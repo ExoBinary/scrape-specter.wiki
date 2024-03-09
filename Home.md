@@ -19,8 +19,8 @@ This project integrates FastAPI with Scrapy to create a powerful and flexible we
 ### Installation
 Clone the repository and install the required dependencies to get started with the project.
 ```
-git clone https://yourrepository.git
-cd path/to/your/project
+git clone https://github.com/ExoBinary/scrape-specter.git
+cd scrape-specter
 pip install -r requirements.txt
 ```
 
