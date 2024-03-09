@@ -3,10 +3,10 @@
 This project integrates FastAPI with Scrapy to create a powerful and flexible web scraping API. Users can initiate scraping tasks via an API endpoint, and the results are stored in a PostgreSQL database, ensuring a robust and scalable solution for web scraping needs.
 
 ## Table of Contents
-[Getting Started](#getting-started)
-[Project Structure](#project-structure)
-[API Usage](#api-usage)
-[Contributing](#contributing)
+* [Getting Started](#getting-started)
+* [Project Structure](#project-structure)
+* [API Usage](#api-usage)
+* [Contributing](#contributing)
 
 ## Getting Started
 
